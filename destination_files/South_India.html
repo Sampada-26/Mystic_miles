@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MysticMiles | South India</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+           
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1c1c1c, #2a2a2a);
+        }
+
+        header {
+            background: rgba(0,0,0,0.85);
+            padding: 15px 40px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header nav a {
+            color: #fff;
+            margin: 0 25px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        header nav a:hover {
+            color: #ffb400;
+        }
+
+        /* Page Heading */
+        .page-heading {
+            text-align: center;
+            padding: 80px 20px 50px;
+            font-size: 60px;
+            font-weight: 800;
+            color: #fff;
+            background: linear-gradient(90deg, #ffd700, #ff6f61, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 15px rgba(255,255,255,0.2);
+            position: relative;
+        }
+
+        .page-heading::after {
+            content: "";
+            display: block;
+            width: 140px;
+            height: 4px;
+            background: #ffd700;
+            margin: 20px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        /* Destination Grid */
+        .dest-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+            gap: 25px;
+            padding: 0 20px 60px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        @media (max-width: 900px) {
+            .dest-grid {
+                grid-template-columns: 1fr; /* 1 card on smaller screens */
+            }
+        }
+
+        /* Card Style */
+        .dest-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            cursor: pointer;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .dest-card img {body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1c1c1c, #2a2a2a);
+        }
+
+        header {
+            background: rgba(0,0,0,0.85);
+            padding: 15px 40px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header nav a {
+            color: #fff;
+            margin: 0 25px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        header nav a:hover {
+            color: #ffb400;
+        }
+
+        /* Page Heading */
+        .page-heading {
+            text-align: center;
+            padding: 80px 20px 50px;
+            font-size: 60px;
+            font-weight: 800;
+            color: #fff;
+            background: linear-gradient(90deg, #ffd700, #ff6f61, #ffd700);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 15px rgba(255,255,255,0.2);
+            position: relative;
+        }
+
+        .page-heading::after {
+            content: "";
+            display: block;
+            width: 140px;
+            height: 4px;
+            background: #ffd700;
+            margin: 20px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        /* Destination Grid */
+        .dest-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+            gap: 25px;
+            padding: 0 20px 60px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        @media (max-width: 900px) {
+            .dest-grid {
+                grid-template-columns: 1fr; /* 1 card on smaller screens */
+            }
+        }
+
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .dest-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .dest-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4); /* subtle shadow only */
+        }
+
+        .dest-overlay {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+            color: #fff;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.4s ease, transform 0.4s ease;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .dest-card:hover .dest-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Fade-in Animation */
+        @keyframes fadeIn {
+            0% {opacity: 0; transform: translateY(20px);}
+            100% {opacity: 1; transform: translateY(0);}
+        }
+        .fade {
+            animation: fadeIn 1s ease forwards;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../destination.html">Destinations</a> 
+        <a href="../Cusine.html">Cuisine</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
+</header>
+
+<h1 class="page-heading">Unveiling the Wonders of South India</h1>
+<section class="dest-grid">
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/Tirupati.jpeg" alt="Tirupati">
+        <div class="dest-overlay">Tirupati , Andhra Pradesh </div>
+    </div>
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/Thekkady.webp" alt="Thekkady">
+        <div class="dest-overlay">Thekkady , Kerla </div>
+    </div>
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/Nagarahole Tiger Reserve.JPG" alt="Nagarahole Tiger Reserve">
+        <div class="dest-overlay">Nagarahole Tiger Reserve , karnataka</div>
+    </div>
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/Hampi.jpg" alt="Hampi">
+        <div class="dest-overlay">Hampi , Karnataka </div>
+    </div>
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/ooty.avif" alt="ooty">
+        <div class="dest-overlay">Ooty , Tamil Nadu</div>
+    </div>
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/konark sun temple.webp" alt="konark sun temple">
+        <div class="dest-overlay">konark sun temple , Odisha</div>
+    </div>
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/kochi.webp" alt="Kochi">
+        <div class="dest-overlay">Kochi , Kerla</div>
+    </div>
+
+    <div class="dest-card fade">
+        <img src="./images_of_south_India/Meenakshi Amman Temple.jpg "alt="Meenakshi_Temple">
+        <div class="dest-overlay">Mennakshi Temple , Madurai , Tamil Nadu</div>
+    </div>
+</section>
+
+
+</body>
+</html>

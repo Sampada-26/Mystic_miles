@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MysticMiles | Destinations</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+       
+        .hero-dest {
+            height: 60vh;
+            background: url('./image/destinations/destinations_upper.jpeg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.6);
+            flex-direction: column;
+            animation: fadeIn 1.2s ease;
+        }
+        .hero-dest h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }        .hero-dest p {
+            font-size: 1.2rem;
+        }
+
+        /* Destination Grid Enhancements */
+        .dest-grid {
+            display: grid;
+            flex-direction: column;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 60px;
+        }
+        .dest-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            cursor: pointer;
+            transform: perspective(1000px) rotateX(0) rotateY(0);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .dest-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        .dest-card:hover img {
+            transform: scale(1.1);
+        }
+        .dest-card:hover {
+            transform: perspective(1000px) rotateX(2deg) rotateY(2deg);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        .dest-overlay {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+            color: white;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            font-weight: bold;
+        }
+        .dest-card:hover .dest-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Fade-in Animation */
+        @keyframes fadeIn {
+            0% {opacity: 0; transform: translateY(20px);}
+            100% {opacity: 1; transform: translateY(0);}
+        }
+        .fade {
+            animation: fadeIn 1s ease forwards;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="./destination.html">Destinations</a> 
+        <a href="./Cusine.html">Cusine</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero-dest">
+    <h1>Top Travel Destinations</h1>
+    <p>Unveiling the Hidden Gems Across the Globe</p>
+</section>
+
+<section class="dest-grid">
+
+    <a href="./destination_files/East_India.html">
+    <div class="dest-card fade">
+        <img src="./image/destinations/Destination_Assam.jpg" alt="Assam">
+        <div class="dest-overlay">Assam , East India</div>
+    </div>
+    </a>
+
+    <a href="./destination_files/North_India.html">
+    <div class="dest-card fade">
+        <img src="./image/destinations/destination_Ladakh.jpg" alt="Ladakh">
+        <div class="dest-overlay">Ladakh , North India</div>
+    </div>
+    </a>
+
+    <a href="./destination_files/South_India.html">
+    <div class="dest-card fade">
+        <img src="./image/destinations/destinations_kerla.jpg" alt="Kerla">
+        <div class="dest-overlay">Kerla , South India</div>
+    </div></a>
+
+    <a href="./destination_files/West_India.html">
+    <div class="dest-card fade">
+        <img src="./image/destinations/destinations_Maharashtra.jpg" alt="Maharashtra">
+        <div class="dest-overlay">Maharashtra , West India</div>
+    </div>
+    </a>
+    
+</section>
+
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MysticMiles | Cusine</title>
+<link rel="stylesheet" href="./style.css">
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background: #000;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: -1;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 20px rgba(0,0,0,0.8);
+}
+
+.hero-content p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: linear-gradient(45deg, #ff6f61, #ff3f81);
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 20px rgba(255, 63, 129, 0.5);
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 30px rgba(255, 63, 129, 0.8);
+}
+
+.destination {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 50px;
+  background-attachment: fixed;
+}
+
+.destination .text {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 15px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.destination h2 {
+  font-size: 2.5rem;
+}
+
+.destination p {
+  font-size: 1rem;
+  max-width: 500px;
+}
+
+footer {
+  background: #111;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+</style></head>
+<body>
+
+<header>
+    <nav>
+        <a href="./index.html">Home</a>
+        <a href="./destination.html">Destinations</a>
+        <a href="./Cusine.html">Cusine</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>🌍 A Symphony of Spices and Stories.</h1>
+    <p>Masala Magic Awaits.</p>
+    <a href="#destinations" class="btn">Start Tour</a>
+  </div>
+</section>
+
+<!-- Destination Sections -->
+<section id="destinations" class="destination" style="background-image:url('./image/cusine/puranpoli.jpg');">
+  <div class="text">
+    <h2>Puran Poli</h2>
+    <p>✨ Where jaggery meets lentils, tradition meets taste – that’s Puran Poli.</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/ukadiche-modak.webp');">
+  <div class="text">
+    <h2>Ukadiche Modak</h2>
+    <p>✨ Soft outside, sweet inside – that’s the magic of Ukadiche Modak</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/Solkadhii.webp');">
+  <div class="text">
+    <h2>Solkadhi</h2>
+    <p>🌴 From the land of coconut palms – Solkadhi’s timeless taste</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/pithla_bhakri.jpg');">
+  <div class="text">
+    <h2>Pithla Bhakri with Thecha</h2>
+    <p>Rustic , robust and roaring with spice</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/Galouti_kebab.webp');">
+  <div class="text">
+    <h2>Galouti Kebab</h2>
+    <p>From Nawabi Kitchens to Your Plate – The Melt-in-Mouth Legacy ✨</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/Nihari.jpeg');">
+  <div class="text">
+    <h2>Nihari</h2>
+    <p> 🍛 Slow-Cooked Royalty, Savored for Centuries.</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/mathura_peda.jpg');">
+  <div class="text">
+    <h2>Mathura Peda</h2>
+    <p>✨Sweetness of Krishna's land in every bite!!</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/imarti.webp');">
+  <div class="text">
+    <h2>Imarti</h2>
+    <p>The Royal Cousine of Jalebi , crafted with elegance </p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/appam.webp');">
+  <div class="text">
+    <h2>Appam and Stew</h2>
+    <p> Golden lace of Appam , royal grace of stew❤️</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/sadya.webp');">
+  <div class="text">
+    <h2>Sadya</h2>
+    <p>Twenty Dishes , one tradition - The Heart of Kerla</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/karimeen.jpg');">
+  <div class="text">
+    <h2>Karimeen Polichathu</h2>
+    <p> 🌊 A Coastal Classic Infused with Love</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/olan.jpg')">
+  <div class="text">
+    <h2>Olan</h2>
+    <p>🍲 A Curry That Speaks in Soft Tones</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/Butter\ Chicken.jpg');">
+  <div class="text">
+    <h2>Butter Chicken (Murgh Makhani)</h2>
+    <p> Where smoky tandoor meets buttery bliss – taste heritage in every bite</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/lassi.jpg');">
+  <div class="text">
+    <h2>Lassi</h2>
+    <p> Cool, creamy, and straight from Punjab’s heart</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/pinni.jpg');">
+  <div class="text">
+    <h2>Pinni</h2>
+    <p> Energy packed, tradition wrapped</p>
+  </div>
+</section>
+
+<section class="destination" style="background-image:url('./image/cusine/Amritsari\ Kulcha.avif');">
+  <div class="text">
+    <h2>Amritsari Kulcha</h2>
+    <p> Crispy outside, stuffed with Punjabi love inside.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p> 2025 MysticMiles | Designed with ❤️</p>
+</footer>
+
+</body>
+</html>
